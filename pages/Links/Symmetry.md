@@ -1,0 +1,1 @@
+- naukatv.ru / [Почему мы не идеальны — физики раскрыли секрет асимметрии организмов](https://naukatv.ru/news/osveschaya_nachalo_razvitiya_zhivotnykh)  *06.02.2025*

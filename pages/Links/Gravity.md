@@ -1,0 +1,4 @@
+- iXBT.com / [Вселенная — суперкомпьютер, а гравитация — лишь побочный эффект её «вычислений»? Новый взгляд на реальность](https://www.ixbt.com/live/science/vselennaya-superkompyuter-a-gravitaciya-lish-pobochnyy-effekt-ee-vychisleniy-novyy-vzglyad-na-realnost.html)
+- iXBT.com / [Гравитация: Квантовый фокус пространства? Как невидимая сила возникает из ниоткуда](https://www.ixbt.com/live/science/gravitaciya-kvantovyy-fokus-prostranstva-kak-nevidimaya-sila-voznikaet-iz-niotkuda.html)
+- Sci.News / [Gravity is Result of Computational Process within Our Universe, Physicist Says](https://www.sci.news/physics/computational-universe-gravity-13861.html)  *Apr 28, 2025*
+- Лайфхакер / [Исследование: гравитация может быть доказательством того, что вся Вселенная — симуляция](https://lifehacker.ru/gravitaciya-dokazatelstvo-simulyacii/)  *29 апреля*

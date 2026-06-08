@@ -1,0 +1,64 @@
+- [Making Molecules: Dot Structures and Ionic Compounds](https://elearning.cpp.edu/learning-objects/making-molecules/)
+- MIT News / [Learning the language of molecules to predict their properties](https://news.mit.edu/2023/learning-language-molecules-predict-properties-0707)
+   - *to predict molecular properties, which could speed up drug discovery and material development.*
+   - *system has an underlying understanding of the rules that dictate how building blocks combine to produce valid molecules.*
+   - *These rules capture the similarities between molecular structures, which helps the system generate new molecules and predict their properties in a data-efficient manner.*
+   - *machine-learning system that automatically learns the “language” of molecules — what is known as a molecular grammar — using only a small, domain-specific dataset. It uses this grammar to construct viable molecules and predict their properties.*
+   - *In language theory, one generates words, sentences, or paragraphs based on a set of grammar rules. You can think of a molecular grammar the same way. It is a set of production rules that dictate how to generate molecules or polymers by combining atoms and substructures.*
+   - *Just like a language grammar, which can generate a plethora of sentences using the same rules, one molecular grammar can represent a vast number of molecules. Molecules with similar structures use the same grammar production rules, and the system learns to understand these similarities.*
+   - *Since structurally similar molecules often have similar properties, the system uses its underlying knowledge of molecular similarity to predict properties of new molecules more efficiently.*
+   - *Once we have this grammar as a representation for all the different molecules, we can use it to boost the process of property prediction*
+   - *The system learns the production rules for a molecular grammar using reinforcement learning — a trial-and-error process where the model is rewarded for behavior that gets it closer to achieving a goal.*
+   - *But because there could be billions of ways to combine atoms and substructures, the process to learn grammar production rules would be too computationally expensive for anything but the tiniest dataset.*
+   - *The researchers decoupled the molecular grammar into two parts. The first part, called a metagrammar, is a general, widely applicable grammar they design manually and give the system at the outset. Then it only needs to learn a much smaller, molecule-specific grammar from the domain dataset. This hierarchical approach speeds up the learning process.*
+   - *This grammar-based representation is very powerful. And because the grammar itself is a very general representation, it can be deployed to different kinds of graph-form data. We are trying to identify other applications beyond chemistry or material science*
+   - *In the future, they also want to extend their current molecular grammar to include the 3D geometry of molecules and polymers, which is key to understanding the interactions between polymer chains. They are also developing an interface that would show a user the learned grammar production rules and solicit feedback to correct rules that may be wrong, boosting the accuracy of the system.*
+- хайтек+ / [Первый искусственный молекулярный мотор крутится на химической энергии](https://hightech.plus/2024/09/22/pervii-iskusstvennii-molekulyarnii-motor-krutitsya-na-himicheskoi-energii)
+- iXBT / [Физики научились «видеть» движение электронов в молекулах](https://www.ixbt.com/news/2025/02/20/fiziki-nauchilis-videt-dvizhenie-jelektronov-v-molekulah.html)  *20 февраля 2025*
+- iXBT / [Почему молекулы есть не в каждом веществе?](https://www.ixbt.com/live/science/pochemu-molekuly-est-ne-v-kazhdom-veschestve.html)
+
+# Wikipedia
+
+- Software
+   - [Molecular design software](https://en.wikipedia.org/wiki/Molecular_design_software)  *notable software for molecular modeling, that provides special support for developing molecular models de novo.*
+   - [Category:Molecular modelling software](https://en.wikipedia.org/wiki/Category:Molecular_modelling_software)
+   - [List of software for Monte Carlo molecular modeling](https://en.wikipedia.org/wiki/List_of_software_for_Monte_Carlo_molecular_modeling)  *computer programs that use Monte Carlo methods for molecular modeling.*
+   - [Category:Monte Carlo molecular modelling software](https://en.wikipedia.org/wiki/Category:Monte_Carlo_molecular_modelling_software)
+   - [Comparison of software for molecular mechanics modeling](https://en.wikipedia.org/wiki/Comparison_of_software_for_molecular_mechanics_modeling)
+   - [Comparison of force-field implementations](https://en.wikipedia.org/wiki/Comparison_of_force-field_implementations)  *notable computer programs implementing molecular mechanics force fields.*
+- [Molecule editor](https://en.wikipedia.org/wiki/Molecule_editor)  *is a computer program for creating and modifying representations of chemical structures.*
+- [List of molecular graphics systems](https://en.wikipedia.org/wiki/List_of_molecular_graphics_systems)  *notable software systems that are used for visualizing macromolecules*
+- [Molecular graphics](https://en.wikipedia.org/wiki/Molecular_graphics)  *is the discipline and philosophy of studying molecules and their properties through graphical representation.*
+- [Template:Molecular visualization](https://en.wikipedia.org/wiki/Template:Molecular_visualization)
+- [Template:Biomolecular structure](https://en.wikipedia.org/wiki/Template:Biomolecular_structure)
+- [Molecular geometry](https://en.wikipedia.org/wiki/Molecular_geometry)  *is the three-dimensional arrangement of the atoms that constitute a molecule.*
+- [Template:Molecular geometries](https://en.wikipedia.org/wiki/Template:Molecular_geometries)
+- [Molecular engineering](https://en.wikipedia.org/wiki/Molecular_engineering)  *is an emerging field of study concerned with the design and testing of molecular properties, behavior and interactions in order to assemble better materials, systems, and processes for specific functions.*
+- [Molecular mechanics](https://en.wikipedia.org/wiki/Molecular_mechanics)  *uses classical mechanics to model molecular systems.*
+   - [Software packages](https://en.wikipedia.org/wiki/Molecular_mechanics#Software_packages)
+- [Molecular modelling](https://en.wikipedia.org/wiki/Molecular_modelling)  *encompasses all methods, theoretical and computational, used to model or mimic the behaviour of molecules.*
+- [Category:Molecular modelling - Wikipedia](https://en.wikipedia.org/wiki/Category:Molecular_modelling)
+- [Molecular modeling on GPUs](https://en.wikipedia.org/wiki/Molecular_modeling_on_GPUs)  *is the technique of using a graphics processing unit (GPU) for molecular simulations.*
+- [Molecular model](https://en.wikipedia.org/wiki/Molecular_model)  *is a physical model of an atomistic system that represents molecules and their processes.*
+- [Molecular dynamics](https://en.wikipedia.org/wiki/Molecular_dynamics)  *is a computer simulation method for analyzing the physical movements of atoms and molecules.*
+   - [Метод классической молекулярной динамики](https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4_%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B9_%D0%BC%D0%BE%D0%BB%D0%B5%D0%BA%D1%83%D0%BB%D1%8F%D1%80%D0%BD%D0%BE%D0%B9_%D0%B4%D0%B8%D0%BD%D0%B0%D0%BC%D0%B8%D0%BA%D0%B8)  *позволяет с использованием современных ЭВМ рассматривать системы, состоящие из нескольких миллионов атомов на временах порядка нескольких пикосекунд. Применение других подходов (тяжело-атомные, крупно-зернистые (coarse-grained) модели) позволяет увеличить шаг интегрирования и тем самым увеличить доступное для наблюдения время до порядка микросекунд.*
+- [Category:Biomolecules by type of organism](https://en.wikipedia.org/wiki/Category:Biomolecules_by_type_of_organism)
+- [Category:Biomolecules](https://en.wikipedia.org/wiki/Category:Biomolecules)
+   - [Категория:Биомолекулы](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%91%D0%B8%D0%BE%D0%BC%D0%BE%D0%BB%D0%B5%D0%BA%D1%83%D0%BB%D1%8B)
+- [Hormone](https://en.wikipedia.org/wiki/Hormone)  *is a class of signaling molecules in multicellular organisms that are sent to distant organs by complex biological processes to regulate physiology and behavior.*
+- [Template:Hormones](https://en.wikipedia.org/wiki/Template:Hormones)
+- [Molecular nanotechnology (MNT)](https://en.wikipedia.org/wiki/Molecular_nanotechnology)  *is a technology based on the ability to build structures to complex, atomic specifications by means of mechanosynthesis.*
+- [Template:Molecular nanotechnology footer](https://en.wikipedia.org/wiki/Template:Molecular_nanotechnology_footer)
+- [Molecular machine](https://en.wikipedia.org/wiki/Molecular_machine#Biological)  *are a class of molecules typically described as an assembly of a discrete number of molecular components intended to produce mechanical movements in response to specific stimuli, mimicking macromolecular devices such as switches and motors.*
+   - [Молекулярная машина](https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D0%BB%D0%B5%D0%BA%D1%83%D0%BB%D1%8F%D1%80%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0)  *это молекулярный компонент, который производит квази-механические движения (выход) в ответ на определенные стимулы (вход).*
+- [Molecular assembler](https://en.wikipedia.org/wiki/Molecular_assembler)  *"proposed device able to guide chemical reactions by positioning reactive molecules with atomic precision"*
+   - [Наноассемблер](https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D0%BD%D0%BE%D0%B0%D1%81%D1%81%D0%B5%D0%BC%D0%B1%D0%BB%D0%B5%D1%80)  *это разрабатываемое устройство наноразмеров, способное собирать из отдельных атомов или молекул сколь угодно сложные конструкции по вводимому в них плану.*
+- [GROMACS](https://en.wikipedia.org/wiki/GROMACS)  *is a molecular dynamics package mainly designed for simulations of proteins, lipids, and nucleic acids.*
+- [CHARMM](https://en.wikipedia.org/wiki/CHARMM)  *is the name of a widely used set of force fields for molecular dynamics, and the name for the molecular dynamics simulation and analysis computer software package associated with them.*
+- [Template:Biochemical families navs](https://en.wikipedia.org/wiki/Template:Biochemical_families_navs)
+   - [Шаблон:Биохимические группы](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%91%D0%B8%D0%BE%D1%85%D0%B8%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5_%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D1%8B)  *Основные группы биохимических молекул*
+- [Category:Molecular biology techniques](https://en.wikipedia.org/wiki/Category:Molecular_biology_techniques)
+
+# Courses
+
+- Stepik / [Введение в молекулярную биологию и биомедицину](https://stepik.org/course/549/promo)
