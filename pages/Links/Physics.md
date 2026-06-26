@@ -22,6 +22,7 @@
 - Хабр / [Я бы в физики пошёл. Где меня научат?](https://habr.com/ru/companies/unn/articles/915064/)
 - New Scientist / [The 30-year fight over how many numbers we need to describe reality](https://www.newscientist.com/article/2498236-the-30-year-fight-over-how-many-numbers-we-need-to-describe-reality/)  *15 October 2025*
 - Quanta Magazine / [Carlo Rovelli’s Radical Perspective on Reality](https://www.quantamagazine.org/carlo-rovellis-radical-perspective-on-reality-20251029/)
+- YouTube / [ПостНаука](https://www.youtube.com/@postnauka) / [Лекции по физике](https://www.youtube.com/playlist?list=PLh6dVTO7f4FYXh71NBlibgxxBR2dH81XM)
 
 # Roadmap
 

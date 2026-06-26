@@ -5,6 +5,7 @@
 - [Space Math @ NASA](https://spacemath.gsfc.nasa.gov/)
 - freeCodeCamp.org
    - [Learn Data Analysis and Visualization with Python Using Astronomical Data](https://www.freecodecamp.org/news/learn-data-analysis-and-visualization-with-python-using-astrongomical-data/)
+- YouTube / [ПостНаука](https://www.youtube.com/@postnauka) / [Лекции по астрономии и астрофизике](https://www.youtube.com/playlist?list=PLh6dVTO7f4FZNolp_xMgOkGnWdkONqgfp)
 
 # Wikipedia
 
