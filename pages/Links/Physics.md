@@ -22,9 +22,12 @@
 - Хабр / [Я бы в физики пошёл. Где меня научат?](https://habr.com/ru/companies/unn/articles/915064/)
 - New Scientist / [The 30-year fight over how many numbers we need to describe reality](https://www.newscientist.com/article/2498236-the-30-year-fight-over-how-many-numbers-we-need-to-describe-reality/)  *15 October 2025*
 - Quanta Magazine / [Carlo Rovelli’s Radical Perspective on Reality](https://www.quantamagazine.org/carlo-rovellis-radical-perspective-on-reality-20251029/)
-- YouTube / [ПостНаука](https://www.youtube.com/@postnauka) / [Лекции по физике](https://www.youtube.com/playlist?list=PLh6dVTO7f4FYXh71NBlibgxxBR2dH81XM)
+- YouTube
+   - [ПостНаука](https://www.youtube.com/@postnauka) / [Лекции по физике](https://www.youtube.com/playlist?list=PLh6dVTO7f4FYXh71NBlibgxxBR2dH81XM)
+   - [@TheoriesofEverything](https://www.youtube.com/@TheoriesofEverything) / [Physics & Computation](https://www.youtube.com/playlist?list=PLZ7ikzmc6zlMhlVNkx2c8_6CKqiimjgvy)
 - [A unified mathematical language for physics and engineering in the 21st century](https://royalsocietypublishing.org/rsta/article-abstract/358/1765/21/52669/A-unified-mathematical-language-for-physics-and?redirectedFrom=fulltext)
    - [Единый математический язык для физики и инженерного искусства в 21 веке](https://habr.com/ru/articles/542030/)
+- r/Physics / [Higher Topos Theory in Physics](https://www.reddit.com/r/Physics/comments/180p3kr/higher_topos_theory_in_physics/?show=original)
 
 # Roadmap
 

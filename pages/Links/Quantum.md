@@ -1,3 +1,5 @@
+# misc.
+
 - [ПостНаука](https://postnauka.ru/)
    - [Гиды](https://postnauka.ru/guides)
       - [Квантовый компьютер](https://postnauka.ru/guides/156100)
@@ -11,6 +13,10 @@
 - iXBT / [Как работает квантовый компьютер: от кубитов до алгоритма Шора](https://www.ixbt.com/live/platform/kak-rabotaet-kvantovyy-kompyuter-ot-kubitov-do-algoritma-shora.html)
 - [r/QuantumPhysics](https://www.reddit.com/r/QuantumPhysics/)
    - [Is the world deterministic or non deterministic?](https://www.reddit.com/r/QuantumPhysics/comments/1360zrn/is_the_world_deterministic_or_non_deterministic/?show=original)
+- YouTube
+   - [@TheoriesofEverything](https://www.youtube.com/@TheoriesofEverything)
+      - [Roger Penrose](https://www.youtube.com/playlist?list=PLZ7ikzmc6zlPp2XphKpssSUnFQDEL3Knb)
+      - [Jacob Barandes](https://www.youtube.com/playlist?list=PLZ7ikzmc6zlO1C9rV1ciBW0cfZ4AqU7qr)
 
 # History
 

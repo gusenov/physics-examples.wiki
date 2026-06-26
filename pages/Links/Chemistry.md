@@ -15,7 +15,9 @@
 - Фокcфорд.Учебник / [Химия](https://foxford.ru/wiki/himiya)
 - [PubChem](https://pubchem.ncbi.nlm.nih.gov/)  *Quickly find chemical information from authoritative sources* 
 - Пикабу / [Альтернативы привычной нам таблицы "Менделеева"](https://pikabu.ru/story/alternativyi_privyichnoy_nam_tablitsyi_mendeleeva_11598176)
-- YouTube / [ПостНаука](https://www.youtube.com/@postnauka) / [Лекции по химии](https://www.youtube.com/playlist?list=PLh6dVTO7f4FYlnGt28f4oBo5JbxsJGFPs)
+- YouTube
+   - [ПостНаука](https://www.youtube.com/@postnauka) / [Лекции по химии](https://www.youtube.com/playlist?list=PLh6dVTO7f4FYlnGt28f4oBo5JbxsJGFPs)
+   - [@TheoriesofEverything](https://www.youtube.com/@TheoriesofEverything) / [Biology & Chemistry](https://www.youtube.com/playlist?list=PLZ7ikzmc6zlNr9fE6t_CiQB0A-f4fnfCy)
 
 # Wikipedia
 
