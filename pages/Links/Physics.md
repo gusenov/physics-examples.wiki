@@ -28,6 +28,7 @@
 - [A unified mathematical language for physics and engineering in the 21st century](https://royalsocietypublishing.org/rsta/article-abstract/358/1765/21/52669/A-unified-mathematical-language-for-physics-and?redirectedFrom=fulltext)
    - [Единый математический язык для физики и инженерного искусства в 21 веке](https://habr.com/ru/articles/542030/)
 - r/Physics / [Higher Topos Theory in Physics](https://www.reddit.com/r/Physics/comments/180p3kr/higher_topos_theory_in_physics/?show=original)
+- [Андрей Коняев на пальцах объясняет идею Азимова про психоисторию](https://www.youtube.com/watch?v=afhkfrCtc-Y)
 
 # Roadmap
 
