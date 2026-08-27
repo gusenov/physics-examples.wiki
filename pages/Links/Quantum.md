@@ -111,6 +111,10 @@
    - Optimized Patient Care Strategies
    - Greener Cloud Solutions
 
+# Critique
+
+- [Sabine Hossenfelder](https://www.youtube.com/@SabineHossenfelder) / [Quantum Computing Failure Now Obvious](https://www.youtube.com/watch?v=DX_oIQ-tA6M)
+
 # LOLZ
 
 - CERN / [CERN scientists find evidence of quantum entanglement in sheep](https://home.cern/news/news/cern/cern-scientists-find-evidence-quantum-entanglement-sheep)  *1 APRIL, 2025*
